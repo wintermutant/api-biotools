@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: fastapi
-          image: wintermutant/twopart-example:v0.0.1
+          image: wintermutant/api-biotools:v0.0.1
           ports:
             - containerPort: 80
           env:
